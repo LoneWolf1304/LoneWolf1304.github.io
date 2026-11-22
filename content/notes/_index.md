@@ -5,16 +5,22 @@ draft = false
 +++
 Well, these are my personal notes (work in progress...) that I made to understand some topics better (and also because I had nothing better to do):
 <ul>
-<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/AdvStatMech/main.pdf" target="_blank" rel="noopener">Advanced Statistical Mechanics</a> - offered in Spring 2026 at IISER-K
-</ul>
-
-<ul>
-<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/GTR/main.pdf" target="_blank" rel="noopener">General Relativity</a> - offered in Autumn 2025 at IISER-K
+<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/AdvCMP/superconductivity.pdf" target="_blank" rel="noopener">BCS Superconductivity</a> - few notes on BCS superconductivity, for the Advanced CMP course offered in Autumn 2026 at IISER-K.
 </ul>
 
 
+
 <ul>
-<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/QFT/main.pdf" target="_blank" rel="noopener">Quantum Field Theory</a> - offered in Autumn 2025 at IISER-K
+<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/AdvStatMech/main.pdf" target="_blank" rel="noopener">Advanced Statistical Mechanics</a> - offered in Spring 2026 at IISER-K.
+</ul>
+
+<ul>
+<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/GTR/main.pdf" target="_blank" rel="noopener">General Relativity</a> - offered in Autumn 2025 at IISER-K.
+</ul>
+
+
+<ul>
+<a href="https://raw.githubusercontent.com/LoneWolf1304/Notes/main/QFT/main.pdf" target="_blank" rel="noopener">Quantum Field Theory</a> - offered in Autumn 2025 at IISER-K.
 </ul>
 
 <ul>
