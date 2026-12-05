@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blog on LoneWolf</title>
+    <link>http://localhost:1313/blog/</link>
+    <description>Recent content in Blog on LoneWolf</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 20:00:00 +0530</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Small Kind Gestures</title>
+      <link>http://localhost:1313/blog/gesture/</link>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 +0530</pubDate>
+      <guid>http://localhost:1313/blog/gesture/</guid>
+      <description>&lt;p&gt;In this era of developing technology and machineries, the one thing which we are losing is compassion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why we try?</title>
+      <link>http://localhost:1313/blog/try/</link>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 +0530</pubDate>
+      <guid>http://localhost:1313/blog/try/</guid>
+      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

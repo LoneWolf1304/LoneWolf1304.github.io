@@ -11,3 +11,34 @@
   height: auto;
   display: inline-block;
 }
+
+
+/* Spacing between blog introduction and first post */
+.blog-entry {
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Blog post titles */
+.blog-title {
+    color: #236b57;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.blog-title:hover {
+    color: #b05a35;
+}
+
+/* Read more links */
+.read-more {
+    color: #a65d32;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.read-more:hover {
+    color: #236b57;
+    text-decoration: underline;
+}
