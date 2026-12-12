@@ -1,6 +1,5 @@
 +++
 title = 'Small Kind Gestures'
-date = 2026-12-05T20:00:00+05:30
 draft = false
 +++
 

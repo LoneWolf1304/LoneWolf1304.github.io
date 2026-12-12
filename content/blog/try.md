@@ -1,6 +1,5 @@
 +++
 title = 'Why we try?'
-date = 2026-12-06T20:00:00+05:30
 draft = false
 +++
 

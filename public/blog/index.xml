@@ -6,21 +6,28 @@
     <description>Recent content in Blog on LoneWolf</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Why we try?</title>
-      <link>http://localhost:1313/blog/try/</link>
-      <pubDate>Sun, 06 Dec 2026 20:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/blog/try/</guid>
-      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description>
-    </item>
     <item>
       <title>Small Kind Gestures</title>
       <link>http://localhost:1313/blog/gesture/</link>
-      <pubDate>Sat, 05 Dec 2026 20:00:00 +0530</pubDate>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/blog/gesture/</guid>
       <description>&lt;p&gt;In this era of developing technology and machineries, the one thing which we are losing is compassion.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>We listen and we judge!</title>
+      <link>http://localhost:1313/blog/judge/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/judge/</guid>
+      <description>&lt;p&gt;I judge people for judging me. Yes, that&amp;rsquo;s true, we all judge each other. It&amp;rsquo;s a common human nature to judge. There&amp;rsquo;s so many reasons why we feel the urge to judge someone.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why we try?</title>
+      <link>http://localhost:1313/blog/try/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/try/</guid>
+      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
