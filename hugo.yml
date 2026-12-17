@@ -14,6 +14,8 @@ mainSections:
   - Contact
 
 params:
+  defaultTheme: light
+  disableThemeToggle: true
   hideFooter: false
   disableScrollToTop: true
 

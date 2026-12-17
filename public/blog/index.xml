@@ -23,11 +23,18 @@
       <description>&lt;p&gt;I judge people for judging me. Yes, that&amp;rsquo;s true, we all judge each other. It&amp;rsquo;s a common human nature to judge. There&amp;rsquo;s so many reasons why we feel the urge to judge someone.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Who am I?</title>
+      <link>http://localhost:1313/blog/identity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/identity/</guid>
+      <description>&lt;p&gt;If we pose the same question in the computer terminal, it returns the user ID of our account. But who are we behind this?&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Why we try?</title>
       <link>http://localhost:1313/blog/try/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/blog/try/</guid>
-      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description>
+      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. And some of us try really hard.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

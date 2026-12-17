@@ -1,44 +1,155 @@
+/* ==========================================================================
+   Site-Wide Accents, Doodles & Blog Card Polish
+   (Preserves PaperMod's theme colors, header, and homepage layout)
+   ========================================================================== */
 
+:root {
+  --accent: #236b57;
+  --accent-hover: #b05a35;
+  --accent-soft: rgba(35, 107, 87, 0.1);
+}
 
+:root[data-theme="dark"] {
+  --accent: #56bfa0;
+  --accent-hover: #e3956e;
+  --accent-soft: rgba(86, 191, 160, 0.14);
+}
 
+html {
+  scroll-behavior: smooth;
+}
+
+.menu a {
+  transition: color 0.2s ease;
+}
+
+.menu a:hover,
+.menu .active {
+  color: var(--accent);
+}
+
+.menu .active {
+  text-decoration-color: var(--accent);
+}
+
+.md-content {
+  line-height: 1.72;
+}
+
+.md-content a:not(.anchor):not(.gallery-jump-pill):not(.note-link) {
+  color: var(--accent);
+  transition: color 0.2s ease;
+}
+
+.md-content a:not(.anchor):not(.gallery-jump-pill):not(.note-link):hover {
+  color: var(--accent-hover);
+}
+
+/* Hand-drawn doodles */
 .centered-image {
   text-align: center;
   margin-top: 2rem;
 }
 
 .centered-image img {
-  max-width: 400px; /* or whatever you prefer */
+  max-width: min(400px, 100%);
   height: auto;
   display: inline-block;
+  border-radius: 12px;
+  transition: transform 0.25s ease;
 }
 
+.centered-image img:hover {
+  transform: scale(1.015);
+}
 
-/* Spacing between blog introduction and first post */
+[data-theme="dark"] .centered-image img {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 0.75rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Blog List Cards */
+.blog-list-header {
+  margin-bottom: 1.25rem;
+}
+
+.blog-list-header h1 {
+  margin-bottom: 0.6rem;
+}
+
+.blog-list-intro {
+  color: var(--secondary);
+  line-height: 1.68;
+}
+
+.blog-list-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-top: 1.5rem;
+}
+
 .blog-entry {
-    margin-top: 2rem;
-    margin-bottom: 1.5rem;
+  margin: 0;
+  padding: 1.3rem 1.4rem;
+  border-radius: 12px;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Blog post titles */
+.blog-entry:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+}
+
+[data-theme="dark"] .blog-entry {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+}
+
+.blog-entry h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
 .blog-title {
-    color: #236b57;
-    text-decoration: none;
-    transition: color 0.2s ease;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
 
 .blog-title:hover {
-    color: #b05a35;
+  color: var(--accent-hover);
 }
 
-/* Read more links */
+.blog-meta {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--secondary);
+  margin-bottom: 0.6rem;
+}
+
+.blog-summary {
+  margin: 0 0 0.8rem;
+  color: var(--content);
+  line-height: 1.62;
+}
+
 .read-more {
-    color: #a65d32;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent-hover);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .read-more:hover {
-    color: #236b57;
-    text-decoration: underline;
+  color: var(--accent);
+  transform: translateX(3px);
 }

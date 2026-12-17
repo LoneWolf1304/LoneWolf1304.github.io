@@ -13,7 +13,7 @@ Many describe me as a bit eccentric (which is fine I guess). In my free time, I 
 
 ### Other things about me which are probably not of much use
 
-I use Arch, btw. For coding purposes, I mainly use Julia. I am a leftie. I don't have much interest in sports/politics (things people tend to discuss the most). Long ago, I used to like painting, and nowadays I sometimes doodle (which is kinda evident from the random doodles here). And I really like to talk gibberish sometimes!
+I use Arch, btw. For coding purposes, I mainly use Julia. I am a leftie. I don't have much interest in sports/politics (things people tend to discuss the most). Long ago, I used to like painting, and nowadays I sometimes doodle (which is kinda evident from the random doodles here). Also, I live in nostalgia; reminiscing the good old days and overthinking about it is one of my favourite pastimes. And I really like to talk gibberish sometimes!
 
 <div class="centered-image">
     <img src="/images/peak.png" alt="About image">

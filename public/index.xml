@@ -35,139 +35,444 @@
       <link>http://localhost:1313/gallery/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/gallery/</guid>
-      <description>&lt;p&gt;Here&amp;rsquo;s some nice pictures of IISER-K campus; a collection of moments when the sky, lighting, and my mood all happened to cooperate simultaneously!
-&lt;div class=&#34;slideshow-container&#34; id=&#34;slideshow-0&#34;&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene1.jpg&#34; alt=&#34;scene1.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene10.jpg&#34; alt=&#34;scene10.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene11.jpg&#34; alt=&#34;scene11.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene12.jpg&#34; alt=&#34;scene12.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene13.jpg&#34; alt=&#34;scene13.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene2.jpg&#34; alt=&#34;scene2.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene3.jpg&#34; alt=&#34;scene3.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene4.jpg&#34; alt=&#34;scene4.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene5.jpg&#34; alt=&#34;scene5.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene6.jpg&#34; alt=&#34;scene6.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene7.jpg&#34; alt=&#34;scene7.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene8.jpg&#34; alt=&#34;scene8.jpg&#34;&gt;
-    &lt;/div&gt;&lt;div class=&#34;mySlides fade&#34;&gt;
-      &lt;img src=&#34;http://localhost:1313/gallery/scene9.jpg&#34; alt=&#34;scene9.jpg&#34;&gt;
+      <description>&lt;p&gt;Here are a few moments captured around the IISER-K campus (as I said, I love to wander aimslessly across spacetime).&lt;/p&gt;
+&lt;div class=&#34;gallery-sections&#34;&gt;&lt;section class=&#34;gallery-section&#34; id=&#34;gallery-section-0-0&#34;&gt;&lt;header class=&#34;gallery-section-header&#34;&gt;
+          &lt;div class=&#34;gallery-section-heading-row&#34;&gt;&lt;h2 class=&#34;gallery-section-title&#34;&gt;IISER-K campus&lt;/h2&gt;&lt;span class=&#34;gallery-count-badge&#34;&gt;13 photos&lt;/span&gt;
+          &lt;/div&gt;&lt;p class=&#34;gallery-section-caption&#34;&gt;A collection of moments around IISER-K when the sky, lighting, and my mood all happened to cooperate simultaneously.&lt;/p&gt;&lt;/header&gt;&lt;div class=&#34;gallery-slideshow&#34; id=&#34;slideshow-0-0&#34; tabindex=&#34;0&#34; aria-roledescription=&#34;carousel&#34; aria-label=&#34;IISER-K campus&#34;&gt;
+          &lt;div class=&#34;gallery-stage&#34;&gt;&lt;figure class=&#34;gallery-slide is-active&#34;
+                      data-index=&#34;0&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene1.jpg&#34;
+                      data-alt=&#34;scene1.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene1.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene1.jpg&#34;
+                     alt=&#34;scene1.jpg&#34;
+                     loading=&#34;eager&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;1&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene2.jpg&#34;
+                      data-alt=&#34;scene2.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene2.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene2.jpg&#34;
+                     alt=&#34;scene2.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;2&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene3.jpg&#34;
+                      data-alt=&#34;scene3.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene3.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene3.jpg&#34;
+                     alt=&#34;scene3.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;3&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene4.jpg&#34;
+                      data-alt=&#34;scene4.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene4.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene4.jpg&#34;
+                     alt=&#34;scene4.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;4&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene5.jpg&#34;
+                      data-alt=&#34;scene5.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene5.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene5.jpg&#34;
+                     alt=&#34;scene5.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;5&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene6.jpg&#34;
+                      data-alt=&#34;scene6.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene6.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene6.jpg&#34;
+                     alt=&#34;scene6.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;6&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene7.jpg&#34;
+                      data-alt=&#34;scene7.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene7.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene7.jpg&#34;
+                     alt=&#34;scene7.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;7&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene8.jpg&#34;
+                      data-alt=&#34;scene8.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene8.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene8.jpg&#34;
+                     alt=&#34;scene8.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;8&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene9.jpg&#34;
+                      data-alt=&#34;scene9.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene9.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene9.jpg&#34;
+                     alt=&#34;scene9.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;9&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene10.jpg&#34;
+                      data-alt=&#34;scene10.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene10.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene10.jpg&#34;
+                     alt=&#34;scene10.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;10&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene11.jpg&#34;
+                      data-alt=&#34;scene11.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene11.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene11.jpg&#34;
+                     alt=&#34;scene11.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;11&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene12.jpg&#34;
+                      data-alt=&#34;scene12.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene12.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene12.jpg&#34;
+                     alt=&#34;scene12.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;figure class=&#34;gallery-slide&#34;
+                      data-index=&#34;12&#34;
+                      data-src=&#34;http://localhost:1313/gallery/scene13.jpg&#34;
+                      data-alt=&#34;scene13.jpg&#34;&gt;
+                &lt;div class=&#34;gallery-slide-backdrop&#34; style=&#34;background-image: url(&#39;/gallery/scene13.jpg&#39;);&#34; aria-hidden=&#34;true&#34;&gt;&lt;/div&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene13.jpg&#34;
+                     alt=&#34;scene13.jpg&#34;
+                     loading=&#34;lazy&#34;
+                     decoding=&#34;async&#34;&gt;
+              &lt;/figure&gt;&lt;div class=&#34;gallery-hud-top&#34;&gt;
+              &lt;span class=&#34;gallery-counter&#34; aria-live=&#34;polite&#34;&gt;1 / 13&lt;/span&gt;
+              &lt;button type=&#34;button&#34; class=&#34;gallery-expand-btn&#34; aria-label=&#34;View fullscreen&#34; title=&#34;View fullscreen&#34;&gt;
+                &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;16&#34; height=&#34;16&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+                  &lt;polyline points=&#34;15 3 21 3 21 9&#34;&gt;&lt;/polyline&gt;
+                  &lt;polyline points=&#34;9 21 3 21 3 15&#34;&gt;&lt;/polyline&gt;
+                  &lt;line x1=&#34;21&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;10&#34;&gt;&lt;/line&gt;
+                  &lt;line x1=&#34;3&#34; y1=&#34;21&#34; x2=&#34;10&#34; y2=&#34;14&#34;&gt;&lt;/line&gt;
+                &lt;/svg&gt;
+              &lt;/button&gt;
+            &lt;/div&gt;&lt;button type=&#34;button&#34; class=&#34;gallery-nav gallery-prev&#34; aria-label=&#34;Previous photo&#34;&gt;
+              &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;20&#34; height=&#34;20&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2.2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+                &lt;polyline points=&#34;15 18 9 12 15 6&#34;&gt;&lt;/polyline&gt;
+              &lt;/svg&gt;
+            &lt;/button&gt;
+            &lt;button type=&#34;button&#34; class=&#34;gallery-nav gallery-next&#34; aria-label=&#34;Next photo&#34;&gt;
+              &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;20&#34; height=&#34;20&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2.2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+                &lt;polyline points=&#34;9 18 15 12 9 6&#34;&gt;&lt;/polyline&gt;
+              &lt;/svg&gt;
+            &lt;/button&gt;&lt;/div&gt;&lt;div class=&#34;gallery-thumbs&#34; role=&#34;tablist&#34; aria-label=&#34;Photo thumbnails&#34;&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb is-active&#34;
+                      data-index=&#34;0&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;true&#34;
+                      aria-label=&#34;Photo 1 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene1_hu_847db94c5cd47996.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;1&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 2 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene2_hu_fc7e6f93ca5ba051.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;2&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 3 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene3_hu_b8e35a59f69d8bd0.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;3&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 4 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene4_hu_ad07c2cf7dfd7c98.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;4&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 5 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene5_hu_c5b8ad0b75012db5.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;5&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 6 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene6_hu_6516ba02daf8b3af.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;6&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 7 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene7_hu_2b04ccc5079be143.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;7&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 8 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene8_hu_947b0ffc9787a2c8.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;8&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 9 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene9_hu_4f16bfc719c2446e.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;9&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 10 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene10_hu_4b0b3568d135c7cd.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;10&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 11 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene11_hu_ba7d5efb8876cb84.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;11&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 12 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene12_hu_67b4ca0820bf425b.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;button type=&#34;button&#34;
+                      class=&#34;gallery-thumb&#34;
+                      data-index=&#34;12&#34;
+                      role=&#34;tab&#34;
+                      aria-selected=&#34;false&#34;
+                      aria-label=&#34;Photo 13 of 13&#34;&gt;
+                &lt;img src=&#34;http://localhost:1313/gallery/scene13_hu_e6446d6fbae17fb3.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+              &lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;/section&gt;&lt;/div&gt;&lt;div class=&#34;gallery-lightbox&#34; id=&#34;gallery-lightbox&#34; role=&#34;dialog&#34; aria-modal=&#34;true&#34; aria-label=&#34;Fullscreen photo viewer&#34; hidden&gt;
+    &lt;div class=&#34;gallery-lightbox-backdrop&#34;&gt;&lt;/div&gt;
+    &lt;div class=&#34;gallery-lightbox-content&#34;&gt;
+      &lt;div class=&#34;gallery-lightbox-topbar&#34;&gt;
+        &lt;span class=&#34;gallery-lightbox-title&#34;&gt;&lt;/span&gt;
+        &lt;div class=&#34;gallery-lightbox-actions&#34;&gt;
+          &lt;span class=&#34;gallery-lightbox-counter&#34;&gt;&lt;/span&gt;
+          &lt;button type=&#34;button&#34; class=&#34;gallery-lightbox-close&#34; aria-label=&#34;Close fullscreen (Esc)&#34;&gt;
+            &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;20&#34; height=&#34;20&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2.2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+              &lt;line x1=&#34;18&#34; y1=&#34;6&#34; x2=&#34;6&#34; y2=&#34;18&#34;&gt;&lt;/line&gt;
+              &lt;line x1=&#34;6&#34; y1=&#34;6&#34; x2=&#34;18&#34; y2=&#34;18&#34;&gt;&lt;/line&gt;
+            &lt;/svg&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&#34;gallery-lightbox-stage&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;gallery-lightbox-nav gallery-lightbox-prev&#34; aria-label=&#34;Previous photo&#34;&gt;
+          &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;24&#34; height=&#34;24&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2.2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+            &lt;polyline points=&#34;15 18 9 12 15 6&#34;&gt;&lt;/polyline&gt;
+          &lt;/svg&gt;
+        &lt;/button&gt;
+        &lt;img class=&#34;gallery-lightbox-img&#34; src=&#34;&#34; alt=&#34;&#34;&gt;
+        &lt;button type=&#34;button&#34; class=&#34;gallery-lightbox-nav gallery-lightbox-next&#34; aria-label=&#34;Next photo&#34;&gt;
+          &lt;svg viewBox=&#34;0 0 24 24&#34; width=&#34;24&#34; height=&#34;24&#34; fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-width=&#34;2.2&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; aria-hidden=&#34;true&#34;&gt;
+            &lt;polyline points=&#34;9 18 15 12 9 6&#34;&gt;&lt;/polyline&gt;
+          &lt;/svg&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
     &lt;/div&gt;
-  &lt;button class=&#34;prev-btn&#34; aria-label=&#34;Previous Slide&#34;&gt;&amp;#10094;&lt;/button&gt;
-  &lt;button class=&#34;next-btn&#34; aria-label=&#34;Next Slide&#34;&gt;&amp;#10095;&lt;/button&gt;
-&lt;/div&gt;
+  &lt;/div&gt;
 
-&lt;style&gt;
-   
-  .slideshow-container {
-    position: relative;
-    max-width: 100%;
-    margin: 2rem auto;
-    overflow: hidden;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    
-     
-    aspect-ratio: 16 / 12; 
-  }
-  .mySlides {
-    display: none;
-    width: 100%;
-    height: 100%;
-  }
-  .mySlides img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    
-     
-    object-fit: cover;
-    object-position: center; 
-  }
-   
+  &lt;script&gt;
+    (function() {
+      if (window.__galleryInitialized) return;
+      window.__galleryInitialized = true;
 
-   
-  .prev-btn, .next-btn {
-    cursor: pointer;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: auto;
-    padding: 16px;
-    color: white;
-    font-weight: bold;
-    font-size: 20px;
-    transition: 0.3s ease;
-    border: none;
-    background-color: rgba(0, 0, 0, 0.4);
-    user-select: none;
-    z-index: 10;
-  }
-  .next-btn {
-    right: 0;
-    border-radius: 3px 0 0 3px;
-  }
-  .prev-btn {
-    left: 0;
-    border-radius: 0 3px 3px 0;
-  }
-  .prev-btn:hover, .next-btn:hover {
-    background-color: rgba(0, 0, 0, 0.8);
-  }
-   
-  .fade {
-    animation: fadeAnim 0.5s ease-in-out;
-  }
-  @keyframes fadeAnim {
-    from { opacity: 0.4; }
-    to { opacity: 1; }
-  }
-&lt;/style&gt;
+      const lightbox = document.getElementById(&#39;gallery-lightbox&#39;);
+      const lbImg = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-img&#39;) : null;
+      const lbCounter = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-counter&#39;) : null;
+      const lbTitle = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-title&#39;) : null;
+      const lbPrev = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-prev&#39;) : null;
+      const lbNext = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-next&#39;) : null;
+      const lbClose = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-close&#39;) : null;
+      const lbBackdrop = lightbox ? lightbox.querySelector(&#39;.gallery-lightbox-backdrop&#39;) : null;
 
-&lt;script&gt;
-  (function() {
-    const container = document.getElementById(&#39;slideshow-0&#39;);
-    const slides = container.getElementsByClassName(&#39;mySlides&#39;);
-    let slideIndex = 0;
+      let activeItems = [];
+      let activeIndex = 0;
+      let activeTitle = &#39;&#39;;
+      let onLightboxSync = null;
 
-    if (slides.length === 0) return;
-
-    function showSlide(index) {
-      if (index &gt;= slides.length) slideIndex = 0;
-      if (index &lt; 0) slideIndex = slides.length - 1;
-      
-      for (let i = 0; i &lt; slides.length; i++) {
-        slides[i].style.display = &#39;none&#39;;
+      function updateLightbox() {
+        if (!lightbox || activeItems.length === 0) return;
+        if (activeIndex &gt;= activeItems.length) activeIndex = 0;
+        if (activeIndex &lt; 0) activeIndex = activeItems.length - 1;
+        const item = activeItems[activeIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.alt;
+        lbCounter.textContent = (activeIndex + 1) + &#39; / &#39; + activeItems.length;
+        lbTitle.textContent = activeTitle;
+        const showNav = activeItems.length &gt; 1;
+        lbPrev.style.display = showNav ? &#39;&#39; : &#39;none&#39;;
+        lbNext.style.display = showNav ? &#39;&#39; : &#39;none&#39;;
+        if (onLightboxSync) onLightboxSync(activeIndex);
       }
-      slides[slideIndex].style.display = &#39;block&#39;;
-    }
 
-    container.querySelector(&#39;.prev-btn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
-      slideIndex--;
-      showSlide(slideIndex);
-    });
+      function openLightbox(items, startIndex, title, syncCb) {
+        if (!lightbox || !items.length) return;
+        activeItems = items;
+        activeIndex = startIndex;
+        activeTitle = title || &#39;&#39;;
+        onLightboxSync = syncCb || null;
+        updateLightbox();
+        lightbox.hidden = false;
+        document.body.style.overflow = &#39;hidden&#39;;
+        lbClose.focus();
+      }
 
-    container.querySelector(&#39;.next-btn&#39;).addEventListener(&#39;click&#39;, () =&gt; {
-      slideIndex++;
-      showSlide(slideIndex);
-    });
+      function closeLightbox() {
+        if (!lightbox || lightbox.hidden) return;
+        lightbox.hidden = true;
+        document.body.style.overflow = &#39;&#39;;
+        activeItems = [];
+        onLightboxSync = null;
+      }
 
-    
-    showSlide(slideIndex);
-  })();
-&lt;/script&gt;
+      if (lightbox) {
+        lbPrev.addEventListener(&#39;click&#39;, () =&gt; { activeIndex--; updateLightbox(); });
+        lbNext.addEventListener(&#39;click&#39;, () =&gt; { activeIndex++; updateLightbox(); });
+        lbClose.addEventListener(&#39;click&#39;, closeLightbox);
+        lbBackdrop.addEventListener(&#39;click&#39;, closeLightbox);
 
-As you can see, the campus looks way more heavenly in these pictures than it actually is!  Well, the campus really is beautiful, and all it takes is a few lonely moments to find it.&lt;/p&gt;</description>
+        document.addEventListener(&#39;keydown&#39;, (e) =&gt; {
+          if (lightbox.hidden) return;
+          if (e.key === &#39;Escape&#39;) closeLightbox();
+          else if (e.key === &#39;ArrowLeft&#39;) { activeIndex--; updateLightbox(); }
+          else if (e.key === &#39;ArrowRight&#39;) { activeIndex++; updateLightbox(); }
+        });
+
+        let lbTouchX = 0;
+        lightbox.addEventListener(&#39;touchstart&#39;, (e) =&gt; {
+          lbTouchX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        lightbox.addEventListener(&#39;touchend&#39;, (e) =&gt; {
+          const dx = e.changedTouches[0].clientX - lbTouchX;
+          if (Math.abs(dx) &gt; 45 &amp;&amp; activeItems.length &gt; 1) {
+            activeIndex += dx &lt; 0 ? 1 : -1;
+            updateLightbox();
+          }
+        }, { passive: true });
+      }
+
+      function initSlideshow(container) {
+        const slides = Array.from(container.querySelectorAll(&#39;.gallery-slide&#39;));
+        const thumbs = Array.from(container.querySelectorAll(&#39;.gallery-thumb&#39;));
+        const counter = container.querySelector(&#39;.gallery-counter&#39;);
+        const prevBtn = container.querySelector(&#39;.gallery-prev&#39;);
+        const nextBtn = container.querySelector(&#39;.gallery-next&#39;);
+        const expandBtn = container.querySelector(&#39;.gallery-expand-btn&#39;);
+        const stage = container.querySelector(&#39;.gallery-stage&#39;);
+        const sectionEl = container.closest(&#39;.gallery-section&#39;);
+        const titleEl = sectionEl ? sectionEl.querySelector(&#39;.gallery-section-title&#39;) : null;
+        const sectionTitle = titleEl ? titleEl.textContent.trim() : &#39;&#39;;
+
+        if (!slides.length) return;
+        let current = 0;
+
+        const items = slides.map(s =&gt; ({
+          src: s.dataset.src,
+          alt: s.dataset.alt || sectionTitle || &#39;Gallery photo&#39;
+        }));
+
+        function show(index, scrollThumb) {
+          current = ((index % slides.length) + slides.length) % slides.length;
+          slides.forEach((s, i) =&gt; s.classList.toggle(&#39;is-active&#39;, i === current));
+          thumbs.forEach((t, i) =&gt; {
+            const active = i === current;
+            t.classList.toggle(&#39;is-active&#39;, active);
+            t.setAttribute(&#39;aria-selected&#39;, active ? &#39;true&#39; : &#39;false&#39;);
+            if (active &amp;&amp; scrollThumb) {
+              t.scrollIntoView({ behavior: &#39;smooth&#39;, block: &#39;nearest&#39;, inline: &#39;center&#39; });
+            }
+          });
+          if (counter) counter.textContent = (current + 1) + &#39; / &#39; + slides.length;
+        }
+
+        if (prevBtn) prevBtn.addEventListener(&#39;click&#39;, (e) =&gt; { e.stopPropagation(); show(current - 1, true); });
+        if (nextBtn) nextBtn.addEventListener(&#39;click&#39;, (e) =&gt; { e.stopPropagation(); show(current + 1, true); });
+
+        thumbs.forEach((t) =&gt; {
+          t.addEventListener(&#39;click&#39;, () =&gt; {
+            const idx = parseInt(t.dataset.index, 10);
+            if (!Number.isNaN(idx)) show(idx, true);
+          });
+        });
+
+        container.addEventListener(&#39;keydown&#39;, (e) =&gt; {
+          if (e.key === &#39;ArrowLeft&#39;) { e.preventDefault(); show(current - 1, true); }
+          else if (e.key === &#39;ArrowRight&#39;) { e.preventDefault(); show(current + 1, true); }
+        });
+
+        let touchStartX = 0;
+        let touchMoved = false;
+        if (stage) {
+          stage.addEventListener(&#39;touchstart&#39;, (e) =&gt; {
+            touchStartX = e.changedTouches[0].clientX;
+            touchMoved = false;
+          }, { passive: true });
+          stage.addEventListener(&#39;touchmove&#39;, (e) =&gt; {
+            if (Math.abs(e.changedTouches[0].clientX - touchStartX) &gt; 10) touchMoved = true;
+          }, { passive: true });
+          stage.addEventListener(&#39;touchend&#39;, (e) =&gt; {
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) &gt; 45 &amp;&amp; slides.length &gt; 1) {
+              show(current + (dx &lt; 0 ? 1 : -1), true);
+            }
+          }, { passive: true });
+
+          stage.addEventListener(&#39;click&#39;, (e) =&gt; {
+            if (touchMoved) return;
+            if (e.target.closest(&#39;button&#39;)) return;
+            openLightbox(items, current, sectionTitle, (idx) =&gt; show(idx, true));
+          });
+        }
+
+        if (expandBtn) {
+          expandBtn.addEventListener(&#39;click&#39;, (e) =&gt; {
+            e.stopPropagation();
+            openLightbox(items, current, sectionTitle, (idx) =&gt; show(idx, true));
+          });
+        }
+
+        show(0, false);
+      }
+
+      function initAll() {
+        document.querySelectorAll(&#39;.gallery-slideshow&#39;).forEach(initSlideshow);
+      }
+
+      if (document.readyState === &#39;loading&#39;) {
+        document.addEventListener(&#39;DOMContentLoaded&#39;, initAll);
+      } else {
+        initAll();
+      }
+    })();
+  &lt;/script&gt;
+&lt;p&gt;As you can see, the campus looks way more heavenly in these pictures than it actually is! Well, the campus really is beautiful, and all it takes is a few lonely moments to find it.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Small Kind Gestures</title>
@@ -184,11 +489,18 @@ As you can see, the campus looks way more heavenly in these pictures than it act
       <description>&lt;p&gt;I judge people for judging me. Yes, that&amp;rsquo;s true, we all judge each other. It&amp;rsquo;s a common human nature to judge. There&amp;rsquo;s so many reasons why we feel the urge to judge someone.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Who am I?</title>
+      <link>http://localhost:1313/blog/identity/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/identity/</guid>
+      <description>&lt;p&gt;If we pose the same question in the computer terminal, it returns the user ID of our account. But who are we behind this?&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Why we try?</title>
       <link>http://localhost:1313/blog/try/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/blog/try/</guid>
-      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description>
+      <description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. And some of us try really hard.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

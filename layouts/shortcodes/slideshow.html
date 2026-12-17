@@ -1,117 +1,433 @@
-{{- /* Unique ID for this specific slideshow instance */ -}}
-{{- $id := printf "slideshow-%d" .Ordinal -}}
+{{- /*
+  Generic Multi-Section Gallery & Slideshow Shortcode
+  Draws from the page bundle's image pool (N images) and partitions them across
+  configured sections without overlap (section 1 takes m, section 2 takes n from N-m, etc.).
+*/ -}}
 
-<div class="slideshow-container" id="{{ $id }}">
-  {{- /* Fetch all images in the current page bundle */ -}}
-  {{- $images := .Page.Resources.ByType "image" -}}
-  
-  {{- range $index, $image := $images -}}
-    <div class="mySlides fade">
-      <img src="{{ $image.RelPermalink }}" alt="{{ $image.Title | default "Slideshow image" }}">
-    </div>
+{{- if eq (lower (printf "%v" (.Get "reset"))) "true" -}}
+  {{- .Page.Store.Set "galleryUsed" (slice) -}}
+{{- end -}}
+
+{{- /* Build naturally-sorted pool of all images in the page bundle */ -}}
+{{- $rawImages := .Page.Resources.ByType "image" -}}
+{{- $sortable := slice -}}
+{{- range $rawImages -}}
+  {{- $key := .Name | lower | replaceRE "([0-9]+)" "000000$1" | replaceRE "0*([0-9]{6,})" "$1" -}}
+  {{- $sortable = $sortable | append (dict "key" $key "img" .) -}}
+{{- end -}}
+{{- $sorted := sort $sortable "key" "asc" -}}
+{{- $pool := slice -}}
+{{- range $sorted -}}
+  {{- $pool = $pool | append .img -}}
+{{- end -}}
+
+{{- /* Determine sections to render: inline params OR front-matter `sections` OR single fallback */ -}}
+{{- $hasInlineParams := or (.Get "title") (.Get "caption") (.Get "count") (.Get "match") (.Get "images") -}}
+{{- $sectionsToProcess := slice -}}
+{{- if $hasInlineParams -}}
+  {{- $sectionsToProcess = slice (dict
+    "title" (.Get "title" | default "")
+    "caption" (.Get "caption" | default "")
+    "count" (.Get "count")
+    "match" (.Get "match" | default "")
+    "images" (.Get "images")
+  ) -}}
+{{- else if .Page.Params.sections -}}
+  {{- $sectionsToProcess = .Page.Params.sections -}}
+{{- else -}}
+  {{- $sectionsToProcess = slice (dict "title" "" "caption" "" "count" -1) -}}
+{{- end -}}
+
+{{- $used := .Page.Store.Get "galleryUsed" | default (slice) -}}
+{{- $renderedSections := slice -}}
+
+{{- range $secIdx, $sec := $sectionsToProcess -}}
+  {{- /* Remaining unused pool: (N - used) */ -}}
+  {{- $available := slice -}}
+  {{- range $pool -}}
+    {{- if not (in $used .Name) -}}
+      {{- $available = $available | append . -}}
+    {{- end -}}
   {{- end -}}
 
-  <!-- Navigation Arrows -->
-  <button class="prev-btn" aria-label="Previous Slide">&#10094;</button>
-  <button class="next-btn" aria-label="Next Slide">&#10095;</button>
-</div>
+  {{- $selected := slice -}}
+  {{- $explicitImages := index $sec "images" -}}
+  {{- $matchPattern := index $sec "match" | default "" -}}
+  {{- $rawCount := index $sec "count" -}}
 
-<style>
-  /* --- THE MODIFIED CSS SECTIONS START HERE --- */
-  .slideshow-container {
-    position: relative;
-    max-width: 100%;
-    margin: 2rem auto;
-    overflow: hidden;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    
-    /* Forces the slideshow container to always maintain a 16:9 shape */
-    aspect-ratio: 16 / 12; 
-  }
-  .mySlides {
-    display: none;
-    width: 100%;
-    height: 100%;
-  }
-  .mySlides img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    
-    /* Centers and crops portrait images cleanly so they don't look warped */
-    object-fit: cover;
-    object-position: center; 
-  }
-  /* --- THE MODIFIED CSS SECTIONS END HERE --- */
+  {{- if $explicitImages -}}
+    {{- $wantedList := slice -}}
+    {{- if reflect.IsSlice $explicitImages -}}
+      {{- $wantedList = $explicitImages -}}
+    {{- else -}}
+      {{- range split (printf "%v" $explicitImages) "," -}}
+        {{- $trimmed := trim . " " -}}
+        {{- if $trimmed -}}
+          {{- $wantedList = $wantedList | append $trimmed -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- range $wanted := $wantedList -}}
+      {{- $wantedLower := lower $wanted -}}
+      {{- range $available -}}
+        {{- if and (or (eq (lower .Name) $wantedLower) (eq (lower (path.Base .Name)) $wantedLower)) (not (in $selected .)) -}}
+          {{- $selected = $selected | append . -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else if $matchPattern -}}
+    {{- $patLower := lower $matchPattern -}}
+    {{- $hasGlob := or (strings.Contains $patLower "*") (strings.Contains $patLower "?") -}}
+    {{- range $available -}}
+      {{- $baseLower := lower (path.Base .Name) -}}
+      {{- $isMatch := false -}}
+      {{- if $hasGlob -}}
+        {{- $isMatch = path.Match $patLower $baseLower -}}
+      {{- else -}}
+        {{- $isMatch = strings.Contains $baseLower $patLower -}}
+      {{- end -}}
+      {{- if $isMatch -}}
+        {{- $selected = $selected | append . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $selected = $available -}}
+  {{- end -}}
 
-  /* Navigation Buttons */
-  .prev-btn, .next-btn {
-    cursor: pointer;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: auto;
-    padding: 16px;
-    color: white;
-    font-weight: bold;
-    font-size: 20px;
-    transition: 0.3s ease;
-    border: none;
-    background-color: rgba(0, 0, 0, 0.4);
-    user-select: none;
-    z-index: 10;
-  }
-  .next-btn {
-    right: 0;
-    border-radius: 3px 0 0 3px;
-  }
-  .prev-btn {
-    left: 0;
-    border-radius: 0 3px 3px 0;
-  }
-  .prev-btn:hover, .next-btn:hover {
-    background-color: rgba(0, 0, 0, 0.8);
-  }
-  /* Fading animation */
-  .fade {
-    animation: fadeAnim 0.5s ease-in-out;
-  }
-  @keyframes fadeAnim {
-    from { opacity: 0.4; }
-    to { opacity: 1; }
-  }
-</style>
+  {{- /* Apply optional count cap (> 0) */ -}}
+  {{- if and (ne $rawCount nil) (ne (printf "%v" $rawCount) "") -}}
+    {{- $countStr := lower (printf "%v" $rawCount) -}}
+    {{- if and (ne $countStr "all") (ne $countStr "rest") -}}
+      {{- $countNum := int $rawCount -}}
+      {{- if gt $countNum 0 -}}
+        {{- $selected = first $countNum $selected -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
 
-<script>
-  (function() {
-    const container = document.getElementById('{{ $id }}');
-    const slides = container.getElementsByClassName('mySlides');
-    let slideIndex = 0;
+  {{- /* Mark selected images as consumed from pool */ -}}
+  {{- range $selected -}}
+    {{- $used = $used | append .Name -}}
+  {{- end -}}
 
-    if (slides.length === 0) return;
+  {{- if gt (len $selected) 0 -}}
+    {{- $title := index $sec "title" | default "" -}}
+    {{- $caption := index $sec "caption" | default "" -}}
+    {{- $uid := printf "%d-%d" $.Ordinal $secIdx -}}
+    {{- $renderedSections = $renderedSections | append (dict
+      "uid" $uid
+      "title" $title
+      "caption" $caption
+      "images" $selected
+    ) -}}
+  {{- end -}}
+{{- end -}}
 
-    function showSlide(index) {
-      if (index >= slides.length) slideIndex = 0;
-      if (index < 0) slideIndex = slides.length - 1;
-      
-      for (let i = 0; i < slides.length; i++) {
-        slides[i].style.display = 'none';
+{{- .Page.Store.Set "galleryUsed" $used -}}
+
+{{- if gt (len $renderedSections) 0 -}}
+  {{- if and (not $hasInlineParams) (gt (len $renderedSections) 1) -}}
+  <nav class="gallery-jump-nav" aria-label="Gallery sections">
+    {{- range $renderedSections -}}
+      {{- if .title -}}
+      <a class="gallery-jump-pill" href="#gallery-section-{{ .uid }}">
+        <span>{{ .title }}</span>
+        <span class="gallery-jump-count">{{ len .images }}</span>
+      </a>
+      {{- end -}}
+    {{- end -}}
+  </nav>
+  {{- end -}}
+
+  <div class="gallery-sections">
+    {{- range $renderedSections -}}
+      {{- $secTitle := .title -}}
+      {{- $secCaption := .caption -}}
+      {{- $imgs := .images -}}
+      {{- $total := len $imgs -}}
+      <section class="gallery-section" id="gallery-section-{{ .uid }}">
+        {{- if or $secTitle $secCaption -}}
+        <header class="gallery-section-header">
+          <div class="gallery-section-heading-row">
+            {{- if $secTitle -}}
+            <h2 class="gallery-section-title">{{ $secTitle }}</h2>
+            {{- end -}}
+            <span class="gallery-count-badge">{{ $total }} {{ if eq $total 1 }}photo{{ else }}photos{{ end }}</span>
+          </div>
+          {{- if $secCaption -}}
+          <p class="gallery-section-caption">{{ $secCaption }}</p>
+          {{- end -}}
+        </header>
+        {{- end -}}
+
+        <div class="gallery-slideshow" id="slideshow-{{ .uid }}" tabindex="0" aria-roledescription="carousel" aria-label="{{ $secTitle | default "Photo slideshow" }}">
+          <div class="gallery-stage">
+            {{- range $i, $img := $imgs -}}
+              {{- $altText := $img.Title | default ($secTitle | default "Gallery photo") -}}
+              <figure class="gallery-slide{{ if eq $i 0 }} is-active{{ end }}"
+                      data-index="{{ $i }}"
+                      data-src="{{ $img.RelPermalink }}"
+                      data-alt="{{ $altText }}">
+                <div class="gallery-slide-backdrop" style="background-image: url('{{ $img.RelPermalink }}');" aria-hidden="true"></div>
+                <img src="{{ $img.RelPermalink }}"
+                     alt="{{ $altText }}"
+                     loading="{{ if eq $i 0 }}eager{{ else }}lazy{{ end }}"
+                     decoding="async">
+              </figure>
+            {{- end -}}
+
+            <div class="gallery-hud-top">
+              <span class="gallery-counter" aria-live="polite">1 / {{ $total }}</span>
+              <button type="button" class="gallery-expand-btn" aria-label="View fullscreen" title="View fullscreen">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+              </button>
+            </div>
+
+            {{- if gt $total 1 -}}
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="gallery-nav gallery-next" aria-label="Next photo">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            {{- end -}}
+          </div>
+
+          {{- if gt $total 1 -}}
+          <div class="gallery-thumbs" role="tablist" aria-label="Photo thumbnails">
+            {{- range $i, $img := $imgs -}}
+              {{- $thumb := $img.Fill "160x110 Center" -}}
+              <button type="button"
+                      class="gallery-thumb{{ if eq $i 0 }} is-active{{ end }}"
+                      data-index="{{ $i }}"
+                      role="tab"
+                      aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+                      aria-label="Photo {{ add $i 1 }} of {{ $total }}">
+                <img src="{{ $thumb.RelPermalink }}" alt="" loading="lazy" decoding="async">
+              </button>
+            {{- end -}}
+          </div>
+          {{- end -}}
+        </div>
+      </section>
+    {{- end -}}
+  </div>
+{{- end -}}
+
+{{- if not (.Page.Store.Get "galleryAssetsRendered") -}}
+  {{- .Page.Store.Set "galleryAssetsRendered" true -}}
+  <div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Fullscreen photo viewer" hidden>
+    <div class="gallery-lightbox-backdrop"></div>
+    <div class="gallery-lightbox-content">
+      <div class="gallery-lightbox-topbar">
+        <span class="gallery-lightbox-title"></span>
+        <div class="gallery-lightbox-actions">
+          <span class="gallery-lightbox-counter"></span>
+          <button type="button" class="gallery-lightbox-close" aria-label="Close fullscreen (Esc)">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="gallery-lightbox-stage">
+        <button type="button" class="gallery-lightbox-nav gallery-lightbox-prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <img class="gallery-lightbox-img" src="" alt="">
+        <button type="button" class="gallery-lightbox-nav gallery-lightbox-next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      if (window.__galleryInitialized) return;
+      window.__galleryInitialized = true;
+
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lbImg = lightbox ? lightbox.querySelector('.gallery-lightbox-img') : null;
+      const lbCounter = lightbox ? lightbox.querySelector('.gallery-lightbox-counter') : null;
+      const lbTitle = lightbox ? lightbox.querySelector('.gallery-lightbox-title') : null;
+      const lbPrev = lightbox ? lightbox.querySelector('.gallery-lightbox-prev') : null;
+      const lbNext = lightbox ? lightbox.querySelector('.gallery-lightbox-next') : null;
+      const lbClose = lightbox ? lightbox.querySelector('.gallery-lightbox-close') : null;
+      const lbBackdrop = lightbox ? lightbox.querySelector('.gallery-lightbox-backdrop') : null;
+
+      let activeItems = [];
+      let activeIndex = 0;
+      let activeTitle = '';
+      let onLightboxSync = null;
+
+      function updateLightbox() {
+        if (!lightbox || activeItems.length === 0) return;
+        if (activeIndex >= activeItems.length) activeIndex = 0;
+        if (activeIndex < 0) activeIndex = activeItems.length - 1;
+        const item = activeItems[activeIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.alt;
+        lbCounter.textContent = (activeIndex + 1) + ' / ' + activeItems.length;
+        lbTitle.textContent = activeTitle;
+        const showNav = activeItems.length > 1;
+        lbPrev.style.display = showNav ? '' : 'none';
+        lbNext.style.display = showNav ? '' : 'none';
+        if (onLightboxSync) onLightboxSync(activeIndex);
       }
-      slides[slideIndex].style.display = 'block';
-    }
 
-    container.querySelector('.prev-btn').addEventListener('click', () => {
-      slideIndex--;
-      showSlide(slideIndex);
-    });
+      function openLightbox(items, startIndex, title, syncCb) {
+        if (!lightbox || !items.length) return;
+        activeItems = items;
+        activeIndex = startIndex;
+        activeTitle = title || '';
+        onLightboxSync = syncCb || null;
+        updateLightbox();
+        lightbox.hidden = false;
+        document.body.style.overflow = 'hidden';
+        lbClose.focus();
+      }
 
-    container.querySelector('.next-btn').addEventListener('click', () => {
-      slideIndex++;
-      showSlide(slideIndex);
-    });
+      function closeLightbox() {
+        if (!lightbox || lightbox.hidden) return;
+        lightbox.hidden = true;
+        document.body.style.overflow = '';
+        activeItems = [];
+        onLightboxSync = null;
+      }
 
-    // Initialize the first slide
-    showSlide(slideIndex);
-  })();
-</script>
+      if (lightbox) {
+        lbPrev.addEventListener('click', () => { activeIndex--; updateLightbox(); });
+        lbNext.addEventListener('click', () => { activeIndex++; updateLightbox(); });
+        lbClose.addEventListener('click', closeLightbox);
+        lbBackdrop.addEventListener('click', closeLightbox);
+
+        document.addEventListener('keydown', (e) => {
+          if (lightbox.hidden) return;
+          if (e.key === 'Escape') closeLightbox();
+          else if (e.key === 'ArrowLeft') { activeIndex--; updateLightbox(); }
+          else if (e.key === 'ArrowRight') { activeIndex++; updateLightbox(); }
+        });
+
+        let lbTouchX = 0;
+        lightbox.addEventListener('touchstart', (e) => {
+          lbTouchX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        lightbox.addEventListener('touchend', (e) => {
+          const dx = e.changedTouches[0].clientX - lbTouchX;
+          if (Math.abs(dx) > 45 && activeItems.length > 1) {
+            activeIndex += dx < 0 ? 1 : -1;
+            updateLightbox();
+          }
+        }, { passive: true });
+      }
+
+      function initSlideshow(container) {
+        const slides = Array.from(container.querySelectorAll('.gallery-slide'));
+        const thumbs = Array.from(container.querySelectorAll('.gallery-thumb'));
+        const counter = container.querySelector('.gallery-counter');
+        const prevBtn = container.querySelector('.gallery-prev');
+        const nextBtn = container.querySelector('.gallery-next');
+        const expandBtn = container.querySelector('.gallery-expand-btn');
+        const stage = container.querySelector('.gallery-stage');
+        const sectionEl = container.closest('.gallery-section');
+        const titleEl = sectionEl ? sectionEl.querySelector('.gallery-section-title') : null;
+        const sectionTitle = titleEl ? titleEl.textContent.trim() : '';
+
+        if (!slides.length) return;
+        let current = 0;
+
+        const items = slides.map(s => ({
+          src: s.dataset.src,
+          alt: s.dataset.alt || sectionTitle || 'Gallery photo'
+        }));
+
+        function show(index, scrollThumb) {
+          current = ((index % slides.length) + slides.length) % slides.length;
+          slides.forEach((s, i) => s.classList.toggle('is-active', i === current));
+          thumbs.forEach((t, i) => {
+            const active = i === current;
+            t.classList.toggle('is-active', active);
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active && scrollThumb) {
+              t.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            }
+          });
+          if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+        }
+
+        if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); show(current - 1, true); });
+        if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); show(current + 1, true); });
+
+        thumbs.forEach((t) => {
+          t.addEventListener('click', () => {
+            const idx = parseInt(t.dataset.index, 10);
+            if (!Number.isNaN(idx)) show(idx, true);
+          });
+        });
+
+        container.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1, true); }
+          else if (e.key === 'ArrowRight') { e.preventDefault(); show(current + 1, true); }
+        });
+
+        let touchStartX = 0;
+        let touchMoved = false;
+        if (stage) {
+          stage.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].clientX;
+            touchMoved = false;
+          }, { passive: true });
+          stage.addEventListener('touchmove', (e) => {
+            if (Math.abs(e.changedTouches[0].clientX - touchStartX) > 10) touchMoved = true;
+          }, { passive: true });
+          stage.addEventListener('touchend', (e) => {
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) > 45 && slides.length > 1) {
+              show(current + (dx < 0 ? 1 : -1), true);
+            }
+          }, { passive: true });
+
+          stage.addEventListener('click', (e) => {
+            if (touchMoved) return;
+            if (e.target.closest('button')) return;
+            openLightbox(items, current, sectionTitle, (idx) => show(idx, true));
+          });
+        }
+
+        if (expandBtn) {
+          expandBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openLightbox(items, current, sectionTitle, (idx) => show(idx, true));
+          });
+        }
+
+        show(0, false);
+      }
+
+      function initAll() {
+        document.querySelectorAll('.gallery-slideshow').forEach(initSlideshow);
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAll);
+      } else {
+        initAll();
+      }
+    })();
+  </script>
+{{- end -}}
