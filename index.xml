@@ -6,117 +6,419 @@
 &lt;div class="centered-image"&gt;
 &lt;img src="https://lonewolf1304.github.io/images/contact.png" alt="About image"&gt;
 &lt;/div&gt;</description></item><item><title>Few Details about Me...</title><link>https://lonewolf1304.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/about/</guid><description>&lt;p&gt;Hi! I am Sagnik, presently in my fifth year of BS-MS at IISER Kolkata. I am a Physics major and interested in chaos in many-body systems and its characterisation using RMT. I also like some Math&amp;hellip;&amp;hellip;but not with much rigour (huh, typical physicist tendency perhaps?).&lt;/p&gt;
-&lt;p&gt;I like to laugh a lot and have watched quite a few comedy series. Few of my favourites (which are quite underrated) are Trial and Error, Malcolm in the Middle, Pushing Daisies, Arrested Development and anything with Diane Morgan.&lt;/p&gt;</description></item><item><title>Gallery</title><link>https://lonewolf1304.github.io/gallery/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/gallery/</guid><description>&lt;p&gt;Here&amp;rsquo;s some nice pictures of IISER-K campus; a collection of moments when the sky, lighting, and my mood all happened to cooperate simultaneously!
-&lt;div class="slideshow-container" id="slideshow-0"&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene1.jpg" alt="scene1.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene10.jpg" alt="scene10.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene11.jpg" alt="scene11.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene12.jpg" alt="scene12.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene13.jpg" alt="scene13.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene2.jpg" alt="scene2.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene3.jpg" alt="scene3.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene4.jpg" alt="scene4.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene5.jpg" alt="scene5.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene6.jpg" alt="scene6.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene7.jpg" alt="scene7.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene8.jpg" alt="scene8.jpg"&gt;
-&lt;/div&gt;&lt;div class="mySlides fade"&gt;
-&lt;img src="https://lonewolf1304.github.io/gallery/scene9.jpg" alt="scene9.jpg"&gt;
+&lt;p&gt;I like to laugh a lot and have watched quite a few comedy series. Few of my favourites (which are quite underrated) are Trial and Error, Malcolm in the Middle, Pushing Daisies, Arrested Development and anything with Diane Morgan.&lt;/p&gt;</description></item><item><title>Gallery</title><link>https://lonewolf1304.github.io/gallery/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/gallery/</guid><description>&lt;p&gt;Here are a few moments captured around the IISER-K campus (as I said, I love to wander aimslessly across spacetime).&lt;/p&gt;
+&lt;div class="gallery-sections"&gt;&lt;section class="gallery-section" id="gallery-section-0-0"&gt;&lt;header class="gallery-section-header"&gt;
+&lt;div class="gallery-section-heading-row"&gt;&lt;h2 class="gallery-section-title"&gt;IISER-K campus&lt;/h2&gt;&lt;span class="gallery-count-badge"&gt;13 photos&lt;/span&gt;
+&lt;/div&gt;&lt;p class="gallery-section-caption"&gt;A collection of moments around IISER-K when the sky, lighting, and my mood all happened to cooperate simultaneously.&lt;/p&gt;&lt;/header&gt;&lt;div class="gallery-slideshow" id="slideshow-0-0" tabindex="0" aria-roledescription="carousel" aria-label="IISER-K campus"&gt;
+&lt;div class="gallery-stage"&gt;&lt;figure class="gallery-slide is-active"
+data-index="0"
+data-src="https://lonewolf1304.github.io/gallery/scene1.jpg"
+data-alt="scene1.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene1.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene1.jpg"
+alt="scene1.jpg"
+loading="eager"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="1"
+data-src="https://lonewolf1304.github.io/gallery/scene2.jpg"
+data-alt="scene2.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene2.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene2.jpg"
+alt="scene2.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="2"
+data-src="https://lonewolf1304.github.io/gallery/scene3.jpg"
+data-alt="scene3.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene3.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene3.jpg"
+alt="scene3.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="3"
+data-src="https://lonewolf1304.github.io/gallery/scene4.jpg"
+data-alt="scene4.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene4.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene4.jpg"
+alt="scene4.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="4"
+data-src="https://lonewolf1304.github.io/gallery/scene5.jpg"
+data-alt="scene5.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene5.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene5.jpg"
+alt="scene5.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="5"
+data-src="https://lonewolf1304.github.io/gallery/scene6.jpg"
+data-alt="scene6.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene6.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene6.jpg"
+alt="scene6.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="6"
+data-src="https://lonewolf1304.github.io/gallery/scene7.jpg"
+data-alt="scene7.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene7.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene7.jpg"
+alt="scene7.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="7"
+data-src="https://lonewolf1304.github.io/gallery/scene8.jpg"
+data-alt="scene8.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene8.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene8.jpg"
+alt="scene8.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="8"
+data-src="https://lonewolf1304.github.io/gallery/scene9.jpg"
+data-alt="scene9.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene9.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene9.jpg"
+alt="scene9.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="9"
+data-src="https://lonewolf1304.github.io/gallery/scene10.jpg"
+data-alt="scene10.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene10.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene10.jpg"
+alt="scene10.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="10"
+data-src="https://lonewolf1304.github.io/gallery/scene11.jpg"
+data-alt="scene11.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene11.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene11.jpg"
+alt="scene11.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="11"
+data-src="https://lonewolf1304.github.io/gallery/scene12.jpg"
+data-alt="scene12.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene12.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene12.jpg"
+alt="scene12.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;figure class="gallery-slide"
+data-index="12"
+data-src="https://lonewolf1304.github.io/gallery/scene13.jpg"
+data-alt="scene13.jpg"&gt;
+&lt;div class="gallery-slide-backdrop" style="background-image: url('/gallery/scene13.jpg');" aria-hidden="true"&gt;&lt;/div&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene13.jpg"
+alt="scene13.jpg"
+loading="lazy"
+decoding="async"&gt;
+&lt;/figure&gt;&lt;div class="gallery-hud-top"&gt;
+&lt;span class="gallery-counter" aria-live="polite"&gt;1 / 13&lt;/span&gt;
+&lt;button type="button" class="gallery-expand-btn" aria-label="View fullscreen" title="View fullscreen"&gt;
+&lt;svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;polyline points="15 3 21 3 21 9"&gt;&lt;/polyline&gt;
+&lt;polyline points="9 21 3 21 3 15"&gt;&lt;/polyline&gt;
+&lt;line x1="21" y1="3" x2="14" y2="10"&gt;&lt;/line&gt;
+&lt;line x1="3" y1="21" x2="10" y2="14"&gt;&lt;/line&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;/div&gt;&lt;button type="button" class="gallery-nav gallery-prev" aria-label="Previous photo"&gt;
+&lt;svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;polyline points="15 18 9 12 15 6"&gt;&lt;/polyline&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;button type="button" class="gallery-nav gallery-next" aria-label="Next photo"&gt;
+&lt;svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;polyline points="9 18 15 12 9 6"&gt;&lt;/polyline&gt;
+&lt;/svg&gt;
+&lt;/button&gt;&lt;/div&gt;&lt;div class="gallery-thumbs" role="tablist" aria-label="Photo thumbnails"&gt;&lt;button type="button"
+class="gallery-thumb is-active"
+data-index="0"
+role="tab"
+aria-selected="true"
+aria-label="Photo 1 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene1_hu_847db94c5cd47996.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="1"
+role="tab"
+aria-selected="false"
+aria-label="Photo 2 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene2_hu_fc7e6f93ca5ba051.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="2"
+role="tab"
+aria-selected="false"
+aria-label="Photo 3 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene3_hu_b8e35a59f69d8bd0.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="3"
+role="tab"
+aria-selected="false"
+aria-label="Photo 4 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene4_hu_ad07c2cf7dfd7c98.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="4"
+role="tab"
+aria-selected="false"
+aria-label="Photo 5 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene5_hu_c5b8ad0b75012db5.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="5"
+role="tab"
+aria-selected="false"
+aria-label="Photo 6 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene6_hu_6516ba02daf8b3af.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="6"
+role="tab"
+aria-selected="false"
+aria-label="Photo 7 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene7_hu_2b04ccc5079be143.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="7"
+role="tab"
+aria-selected="false"
+aria-label="Photo 8 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene8_hu_947b0ffc9787a2c8.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="8"
+role="tab"
+aria-selected="false"
+aria-label="Photo 9 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene9_hu_4f16bfc719c2446e.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="9"
+role="tab"
+aria-selected="false"
+aria-label="Photo 10 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene10_hu_4b0b3568d135c7cd.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="10"
+role="tab"
+aria-selected="false"
+aria-label="Photo 11 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene11_hu_ba7d5efb8876cb84.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="11"
+role="tab"
+aria-selected="false"
+aria-label="Photo 12 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene12_hu_67b4ca0820bf425b.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;button type="button"
+class="gallery-thumb"
+data-index="12"
+role="tab"
+aria-selected="false"
+aria-label="Photo 13 of 13"&gt;
+&lt;img src="https://lonewolf1304.github.io/gallery/scene13_hu_e6446d6fbae17fb3.jpg" alt="" loading="lazy" decoding="async"&gt;
+&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/section&gt;&lt;/div&gt;&lt;div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Fullscreen photo viewer" hidden&gt;
+&lt;div class="gallery-lightbox-backdrop"&gt;&lt;/div&gt;
+&lt;div class="gallery-lightbox-content"&gt;
+&lt;div class="gallery-lightbox-topbar"&gt;
+&lt;span class="gallery-lightbox-title"&gt;&lt;/span&gt;
+&lt;div class="gallery-lightbox-actions"&gt;
+&lt;span class="gallery-lightbox-counter"&gt;&lt;/span&gt;
+&lt;button type="button" class="gallery-lightbox-close" aria-label="Close fullscreen (Esc)"&gt;
+&lt;svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;line x1="18" y1="6" x2="6" y2="18"&gt;&lt;/line&gt;
+&lt;line x1="6" y1="6" x2="18" y2="18"&gt;&lt;/line&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
 &lt;/div&gt;
-&lt;button class="prev-btn" aria-label="Previous Slide"&gt;&amp;#10094;&lt;/button&gt;
-&lt;button class="next-btn" aria-label="Next Slide"&gt;&amp;#10095;&lt;/button&gt;
 &lt;/div&gt;
-&lt;style&gt;
-.slideshow-container {
-position: relative;
-max-width: 100%;
-margin: 2rem auto;
-overflow: hidden;
-border-radius: 8px;
-box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-aspect-ratio: 16 / 12;
-}
-.mySlides {
-display: none;
-width: 100%;
-height: 100%;
-}
-.mySlides img {
-width: 100%;
-height: 100%;
-display: block;
-object-fit: cover;
-object-position: center;
-}
-.prev-btn, .next-btn {
-cursor: pointer;
-position: absolute;
-top: 50%;
-transform: translateY(-50%);
-width: auto;
-padding: 16px;
-color: white;
-font-weight: bold;
-font-size: 20px;
-transition: 0.3s ease;
-border: none;
-background-color: rgba(0, 0, 0, 0.4);
-user-select: none;
-z-index: 10;
-}
-.next-btn {
-right: 0;
-border-radius: 3px 0 0 3px;
-}
-.prev-btn {
-left: 0;
-border-radius: 0 3px 3px 0;
-}
-.prev-btn:hover, .next-btn:hover {
-background-color: rgba(0, 0, 0, 0.8);
-}
-.fade {
-animation: fadeAnim 0.5s ease-in-out;
-}
-@keyframes fadeAnim {
-from { opacity: 0.4; }
-to { opacity: 1; }
-}
-&lt;/style&gt;
+&lt;div class="gallery-lightbox-stage"&gt;
+&lt;button type="button" class="gallery-lightbox-nav gallery-lightbox-prev" aria-label="Previous photo"&gt;
+&lt;svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;polyline points="15 18 9 12 15 6"&gt;&lt;/polyline&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;img class="gallery-lightbox-img" src="" alt=""&gt;
+&lt;button type="button" class="gallery-lightbox-nav gallery-lightbox-next" aria-label="Next photo"&gt;
+&lt;svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+&lt;polyline points="9 18 15 12 9 6"&gt;&lt;/polyline&gt;
+&lt;/svg&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 &lt;script&gt;
 (function() {
-const container = document.getElementById('slideshow-0');
-const slides = container.getElementsByClassName('mySlides');
-let slideIndex = 0;
-if (slides.length === 0) return;
-function showSlide(index) {
-if (index &gt;= slides.length) slideIndex = 0;
-if (index &lt; 0) slideIndex = slides.length - 1;
-for (let i = 0; i &lt; slides.length; i++) {
-slides[i].style.display = 'none';
+if (window.__galleryInitialized) return;
+window.__galleryInitialized = true;
+const lightbox = document.getElementById('gallery-lightbox');
+const lbImg = lightbox ? lightbox.querySelector('.gallery-lightbox-img') : null;
+const lbCounter = lightbox ? lightbox.querySelector('.gallery-lightbox-counter') : null;
+const lbTitle = lightbox ? lightbox.querySelector('.gallery-lightbox-title') : null;
+const lbPrev = lightbox ? lightbox.querySelector('.gallery-lightbox-prev') : null;
+const lbNext = lightbox ? lightbox.querySelector('.gallery-lightbox-next') : null;
+const lbClose = lightbox ? lightbox.querySelector('.gallery-lightbox-close') : null;
+const lbBackdrop = lightbox ? lightbox.querySelector('.gallery-lightbox-backdrop') : null;
+let activeItems = [];
+let activeIndex = 0;
+let activeTitle = '';
+let onLightboxSync = null;
+function updateLightbox() {
+if (!lightbox || activeItems.length === 0) return;
+if (activeIndex &gt;= activeItems.length) activeIndex = 0;
+if (activeIndex &lt; 0) activeIndex = activeItems.length - 1;
+const item = activeItems[activeIndex];
+lbImg.src = item.src;
+lbImg.alt = item.alt;
+lbCounter.textContent = (activeIndex + 1) + ' / ' + activeItems.length;
+lbTitle.textContent = activeTitle;
+const showNav = activeItems.length &gt; 1;
+lbPrev.style.display = showNav ? '' : 'none';
+lbNext.style.display = showNav ? '' : 'none';
+if (onLightboxSync) onLightboxSync(activeIndex);
 }
-slides[slideIndex].style.display = 'block';
+function openLightbox(items, startIndex, title, syncCb) {
+if (!lightbox || !items.length) return;
+activeItems = items;
+activeIndex = startIndex;
+activeTitle = title || '';
+onLightboxSync = syncCb || null;
+updateLightbox();
+lightbox.hidden = false;
+document.body.style.overflow = 'hidden';
+lbClose.focus();
 }
-container.querySelector('.prev-btn').addEventListener('click', () =&gt; {
-slideIndex--;
-showSlide(slideIndex);
+function closeLightbox() {
+if (!lightbox || lightbox.hidden) return;
+lightbox.hidden = true;
+document.body.style.overflow = '';
+activeItems = [];
+onLightboxSync = null;
+}
+if (lightbox) {
+lbPrev.addEventListener('click', () =&gt; { activeIndex--; updateLightbox(); });
+lbNext.addEventListener('click', () =&gt; { activeIndex++; updateLightbox(); });
+lbClose.addEventListener('click', closeLightbox);
+lbBackdrop.addEventListener('click', closeLightbox);
+document.addEventListener('keydown', (e) =&gt; {
+if (lightbox.hidden) return;
+if (e.key === 'Escape') closeLightbox();
+else if (e.key === 'ArrowLeft') { activeIndex--; updateLightbox(); }
+else if (e.key === 'ArrowRight') { activeIndex++; updateLightbox(); }
 });
-container.querySelector('.next-btn').addEventListener('click', () =&gt; {
-slideIndex++;
-showSlide(slideIndex);
+let lbTouchX = 0;
+lightbox.addEventListener('touchstart', (e) =&gt; {
+lbTouchX = e.changedTouches[0].clientX;
+}, { passive: true });
+lightbox.addEventListener('touchend', (e) =&gt; {
+const dx = e.changedTouches[0].clientX - lbTouchX;
+if (Math.abs(dx) &gt; 45 &amp;&amp; activeItems.length &gt; 1) {
+activeIndex += dx &lt; 0 ? 1 : -1;
+updateLightbox();
+}
+}, { passive: true });
+}
+function initSlideshow(container) {
+const slides = Array.from(container.querySelectorAll('.gallery-slide'));
+const thumbs = Array.from(container.querySelectorAll('.gallery-thumb'));
+const counter = container.querySelector('.gallery-counter');
+const prevBtn = container.querySelector('.gallery-prev');
+const nextBtn = container.querySelector('.gallery-next');
+const expandBtn = container.querySelector('.gallery-expand-btn');
+const stage = container.querySelector('.gallery-stage');
+const sectionEl = container.closest('.gallery-section');
+const titleEl = sectionEl ? sectionEl.querySelector('.gallery-section-title') : null;
+const sectionTitle = titleEl ? titleEl.textContent.trim() : '';
+if (!slides.length) return;
+let current = 0;
+const items = slides.map(s =&gt; ({
+src: s.dataset.src,
+alt: s.dataset.alt || sectionTitle || 'Gallery photo'
+}));
+function show(index, scrollThumb) {
+current = ((index % slides.length) + slides.length) % slides.length;
+slides.forEach((s, i) =&gt; s.classList.toggle('is-active', i === current));
+thumbs.forEach((t, i) =&gt; {
+const active = i === current;
+t.classList.toggle('is-active', active);
+t.setAttribute('aria-selected', active ? 'true' : 'false');
+if (active &amp;&amp; scrollThumb) {
+t.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+}
 });
-showSlide(slideIndex);
+if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+}
+if (prevBtn) prevBtn.addEventListener('click', (e) =&gt; { e.stopPropagation(); show(current - 1, true); });
+if (nextBtn) nextBtn.addEventListener('click', (e) =&gt; { e.stopPropagation(); show(current + 1, true); });
+thumbs.forEach((t) =&gt; {
+t.addEventListener('click', () =&gt; {
+const idx = parseInt(t.dataset.index, 10);
+if (!Number.isNaN(idx)) show(idx, true);
+});
+});
+container.addEventListener('keydown', (e) =&gt; {
+if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1, true); }
+else if (e.key === 'ArrowRight') { e.preventDefault(); show(current + 1, true); }
+});
+let touchStartX = 0;
+let touchMoved = false;
+if (stage) {
+stage.addEventListener('touchstart', (e) =&gt; {
+touchStartX = e.changedTouches[0].clientX;
+touchMoved = false;
+}, { passive: true });
+stage.addEventListener('touchmove', (e) =&gt; {
+if (Math.abs(e.changedTouches[0].clientX - touchStartX) &gt; 10) touchMoved = true;
+}, { passive: true });
+stage.addEventListener('touchend', (e) =&gt; {
+const dx = e.changedTouches[0].clientX - touchStartX;
+if (Math.abs(dx) &gt; 45 &amp;&amp; slides.length &gt; 1) {
+show(current + (dx &lt; 0 ? 1 : -1), true);
+}
+}, { passive: true });
+stage.addEventListener('click', (e) =&gt; {
+if (touchMoved) return;
+if (e.target.closest('button')) return;
+openLightbox(items, current, sectionTitle, (idx) =&gt; show(idx, true));
+});
+}
+if (expandBtn) {
+expandBtn.addEventListener('click', (e) =&gt; {
+e.stopPropagation();
+openLightbox(items, current, sectionTitle, (idx) =&gt; show(idx, true));
+});
+}
+show(0, false);
+}
+function initAll() {
+document.querySelectorAll('.gallery-slideshow').forEach(initSlideshow);
+}
+if (document.readyState === 'loading') {
+document.addEventListener('DOMContentLoaded', initAll);
+} else {
+initAll();
+}
 })();
 &lt;/script&gt;
-As you can see, the campus looks way more heavenly in these pictures than it actually is! Well, the campus really is beautiful, and all it takes is a few lonely moments to find it.&lt;/p&gt;</description></item><item><title>Small Kind Gestures</title><link>https://lonewolf1304.github.io/blog/gesture/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/gesture/</guid><description>&lt;p&gt;In this era of developing technology and machineries, the one thing which we are losing is compassion.&lt;/p&gt;</description></item><item><title>We listen and we judge!</title><link>https://lonewolf1304.github.io/blog/judge/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/judge/</guid><description>&lt;p&gt;I judge people for judging me. Yes, that&amp;rsquo;s true, we all judge each other. It&amp;rsquo;s a common human nature to judge. There&amp;rsquo;s so many reasons why we feel the urge to judge someone.&lt;/p&gt;</description></item><item><title>Why we try?</title><link>https://lonewolf1304.github.io/blog/try/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/try/</guid><description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. We try really hard.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;As you can see, the campus looks way more heavenly in these pictures than it actually is! Well, the campus really is beautiful, and all it takes is a few lonely moments to find it.&lt;/p&gt;</description></item><item><title>Small Kind Gestures</title><link>https://lonewolf1304.github.io/blog/gesture/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/gesture/</guid><description>&lt;p&gt;In this era of developing technology and machineries, the one thing which we are losing is compassion.&lt;/p&gt;</description></item><item><title>We listen and we judge!</title><link>https://lonewolf1304.github.io/blog/judge/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/judge/</guid><description>&lt;p&gt;I judge people for judging me. Yes, that&amp;rsquo;s true, we all judge each other. It&amp;rsquo;s a common human nature to judge. There&amp;rsquo;s so many reasons why we feel the urge to judge someone.&lt;/p&gt;</description></item><item><title>Why we try?</title><link>https://lonewolf1304.github.io/blog/try/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lonewolf1304.github.io/blog/try/</guid><description>&lt;p&gt;To try is a natural human urge. Given any task, if it&amp;rsquo;s at all possible for us to do, we first try. And some of us try really hard.&lt;/p&gt;</description></item></channel></rss>
